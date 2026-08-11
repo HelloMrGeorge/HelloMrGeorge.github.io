@@ -16,11 +16,11 @@ I am a researcher focused on reinforcement learning, machine learning, game theo
 
 ### 2026-present — Research Assistant of Mechanical Engineering Department
 City University of Hong Kong, Hong Kong, China
-Reported to Prof. [Changhuang Wan](https://scholars.cityu.edu.hk/en/persons/changwan/))  
+Reported to Prof. [Changhuang Wan](https://scholars.cityu.edu.hk/en/persons/changwan/)
 
 ### 2023–2026 — Professional Master of Engineering in Electronic Information
 Chongqing University, Chongqing, China  
-Supervised by Prof. [Gangshan Jing](https://www.researchgate.net/profile/Gangshan-Jing-2)  
+Supervised by Prof. [Gangshan Jing](https://www.researchgate.net/profile/Gangshan-Jing-2)
 GPA: 3.84/4.00
 
 Relevant coursework:
