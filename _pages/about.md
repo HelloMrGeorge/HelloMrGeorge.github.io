@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Jianglin Ding | Researcher in MARL and Intelligent Transportation"
+title: "Jianglin Ding"
 author_profile: true
 redirect_from:
   - /about/
@@ -16,11 +16,11 @@ I am a researcher focused on reinforcement learning, machine learning, game theo
 
 ### 2026-present — Research Assistant of Mechanical Engineering Department
 City University of Hong Kong, Hong Kong, China
-Reported to Prof. Changhuang Wan
+Reported to Prof. [https://scholars.cityu.edu.hk/en/persons/changwan/](Changhuang Wan)  
 
 ### 2023–2026 — Professional Master of Engineering in Electronic Information
 Chongqing University, Chongqing, China  
-Supervised by Prof. Gangshan Jing  
+Supervised by Prof. [https://www.researchgate.net/profile/Gangshan-Jing-2](Gangshan Jing)  
 GPA: 3.84/4.00
 
 Relevant coursework:
