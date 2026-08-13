@@ -18,7 +18,7 @@ I am a researcher focused on reinforcement learning, machine learning, game theo
 
 City University of Hong Kong, Hong Kong, China
 
-Reported to Prof. [Changhuang Wan](https://scholars.cityu.edu.hk/en/persons/changwan/)
+Supervised by Prof. [Changhuang Wan](https://scholars.cityu.edu.hk/en/persons/changwan/)
 
 ### 2023–2026 — Professional Master of Engineering in Electronic Information
 
@@ -26,7 +26,7 @@ Chongqing University, Chongqing, China
 
 Supervised by Prof. [Gangshan Jing](https://www.researchgate.net/profile/Gangshan-Jing-2)
 
-GPA: 3.84/4.00
+<!-- GPA: 3.84/4.00 -->
 
 Relevant coursework:
 - Matrix Theory
@@ -41,7 +41,7 @@ Thesis:
 
 Chongqing University, Chongqing, China  
 
-GPA: 3.41/4.00
+<!-- GPA: 3.41/4.00 -->
 
 Relevant coursework:
 - Functional Analysis
@@ -70,9 +70,9 @@ The 26th Research Institute of China Electronics Technology Group Corporation
 
 ## Publications
 
-- Sparse action-dependent policy iteration under coordination structures: convergence and optimality. Accepted at UAI 2026.
+- Sparse action-dependent policy iteration under coordination structures: convergence and optimality. Accepted at UAI 2026. [[Paper](https://openreview.net/pdf?id=5vLIkKZ7yQ)]
 - Beyond Nash equilibrium: g-equilibrium via action-dependent policies in cooperative Markov games. Accepted at CDC 2026.
-- Action dependency graphs for globally optimal coordinated reinforcement learning. arXiv, 2025.
+- Action dependency graphs for globally optimal coordinated reinforcement learning. arXiv, 2025. [[arXiv](https://arxiv.org/abs/2506.00797)]
 
 ## Skills
 
@@ -83,7 +83,5 @@ Python, JavaScript, Linux, PyTorch, SUMO, MATLAB, Lean
 - Email: [HelloMrGeorge@outlook.com](mailto:HelloMrGeorge@outlook.com)
 - GitHub: [github.com/HelloMrGeorge](https://github.com/HelloMrGeorge)
 - LinkedIn: [linkedin.com/in/jianglin-ding-37000140b](https://linkedin.com/in/jianglin-ding-37000140b)
-- CV PDF: [Add your CV PDF](#)
-- ORCID: [Add link](#)
 - ResearchGate: [https://www.researchgate.net/profile/Jianglin-Ding-2](https://www.researchgate.net/profile/Jianglin-Ding-2)
 
