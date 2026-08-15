@@ -9,7 +9,8 @@ redirect_from:
 
 ## Personal Profile
 
-I am a researcher focused on reinforcement learning, machine learning, game theory, and non-convex optimization. My work also connects theoretical analysis with practical applications such as adaptive traffic signal control.
+I am a researcher focused on reinforcement learning, machine learning, game theory, and non-convex optimization. My work also connects theoretical analysis with practical applications such as adaptive traffic signal control. ***I am currently seeking PhD opportunities. Feel free to contact me if you are interested in my research or potential collaboration.***
+
 
 
 ## Education
