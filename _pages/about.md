@@ -70,4 +70,4 @@ Python, JavaScript, MATLAB, PyTorch, EPyMARL, SUMO, Git, Linux
 
 ## Contact
 
-[HelloMrGeorge@outlook.com](mailto:HelloMrGeorge@outlook.com) · [GitHub](https://github.com/HelloMrGeorge) · [LinkedIn](https://www.linkedin.com/in/jianglin-ding-37000140b/)
+[jianding@cityu.edu.hk](mailto:jianding@cityu.edu.hk) · [GitHub](https://github.com/HelloMrGeorge) · [LinkedIn](https://www.linkedin.com/in/jianglin-ding-37000140b/)
